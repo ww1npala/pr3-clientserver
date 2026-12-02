@@ -75,23 +75,28 @@ Mailpit дозволяє перехоплювати та переглядати 
 
 Створення сертифікатів X.509
 
-*[Вставте скриншот створення сертифікатів X.509]*
+<img width="1293" height="616" alt="image" src="https://github.com/user-attachments/assets/41e2e3fe-c2a7-4c38-8dd4-61a13068b903" />
+
 
 Запуск захищеного mTLS-сервера
 
-*[Вставте скриншот запуску захищеного mTLS-сервера]*
+<img width="498" height="76" alt="image" src="https://github.com/user-attachments/assets/9461a2bd-ac42-4f52-894e-fd51aa651104" />
+
 
 Успішне mTLS-з'єднання та надсилання сповіщення
 
-*[Вставте скриншот успішного mTLS-з'єднання та роботи клієнта]*
+<img width="601" height="129" alt="image" src="https://github.com/user-attachments/assets/ff4216a7-43cf-469b-a31d-0eadddb3d39c" />
+
 
 Відхилення неавторизованого клієнта без сертифіката
 
-*[Вставте скриншот відхилення підключення без сертифіката]*
+<img width="540" height="70" alt="image" src="https://github.com/user-attachments/assets/238c36b1-5ba1-4b57-bdec-28df99d3fc4c" />
+
 
 Вміст отриманого електронного листа у Mailpit
 
-*[Вставте скриншот отриманого листа у вебінтерфейсі Mailpit]*
+<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/ec2c8824-da17-4b2d-ac7f-696ff7c15611" />
+
 
 ### 4. Висновок
 
